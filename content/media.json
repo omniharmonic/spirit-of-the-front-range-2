@@ -331,5 +331,17 @@
     "alt": "Driftwood resting in shallow water at the edge of a creek.",
     "originalName": "gathering-02.jpg",
     "createdAt": "2026-10-29T16:13:07.030Z"
+  },
+  "media/2026/12/solidarity-suppers-flyer-td9m.jpg": {
+    "id": "med_td9mh596zv",
+    "path": "media/2026/12/solidarity-suppers-flyer-td9m.jpg",
+    "kind": "image",
+    "mime": "image/jpeg",
+    "bytes": 365199,
+    "width": 1350,
+    "height": 1350,
+    "alt": "Solidarity Suppers and Resilience Council flyer: “Come to the table, and come to listen.” Nov 24 Cultural Resiliency, Jan 8 Neighborhood Resiliency, Feb 9 Food Systems Resiliency. 5–9 PM at Nyland Cohousing, Lafayette. Sliding scale, free to $200.",
+    "originalName": "solidarity-suppers-flyer.jpg",
+    "createdAt": "2026-12-01T06:08:23.824Z"
   }
 }

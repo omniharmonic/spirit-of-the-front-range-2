@@ -250,6 +250,153 @@
       ]
     },
     {
+      "id": "sec_xn35k23t99",
+      "label": "Upcoming Solidarity Suppers",
+      "anchor": "upcoming-suppers",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            5,
+            7
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "background": {
+          "type": "color",
+          "color": "#F2EAD8"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_70bwdm1jy6",
+          "type": "image",
+          "v": 1,
+          "column": 0,
+          "fields": {
+            "image": {
+              "src": "media/2026/12/solidarity-suppers-flyer-td9m.jpg",
+              "alt": "Solidarity Suppers and Resilience Council flyer: “Come to the table, and come to listen.” Nov 24 Cultural Resiliency, Jan 8 Neighborhood Resiliency, Feb 9 Food Systems Resiliency. 5–9 PM at Nyland Cohousing, Lafayette. Sliding scale, free to $200."
+            },
+            "aspect": "1:1",
+            "lightbox": true
+          }
+        },
+        {
+          "id": "blk_sap68sbhe7",
+          "type": "heading",
+          "v": 1,
+          "column": 1,
+          "fields": {
+            "text": "Come to the table. And come to listen.",
+            "level": "h3",
+            "size": "h3",
+            "eyebrow": "Upcoming Suppers · Winter series"
+          },
+          "variant": "eyebrow-rule"
+        },
+        {
+          "id": "blk_n4rmp467d6",
+          "type": "text",
+          "v": 1,
+          "column": 1,
+          "fields": {
+            "content": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "A shared meal, then a council with elders and honored guests."
+                    }
+                  ]
+                },
+                {
+                  "type": "bulletList",
+                  "content": [
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Fri, Jan 8",
+                              "marks": [
+                                {
+                                  "type": "bold"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " — Neighborhood Resiliency Council"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "listItem",
+                      "content": [
+                        {
+                          "type": "paragraph",
+                          "content": [
+                            {
+                              "type": "text",
+                              "text": "Tue, Feb 9",
+                              "marks": [
+                                {
+                                  "type": "bold"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " — Food Systems Resiliency Council"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "5–9 PM at Nyland Cohousing Community, Lafayette. Sliding scale, free to $200."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "blk_xdppakh1h9",
+          "type": "button",
+          "v": 1,
+          "column": 1,
+          "fields": {
+            "label": "Reserve a seat for Jan 8",
+            "link": {
+              "type": "url",
+              "url": "https://luma.com/8dw5uukd",
+              "newTab": true
+            },
+            "role": "primary"
+          }
+        }
+      ]
+    },
+    {
       "id": "sec_edd1z54ppb",
       "preset": "component/sp-solidarity-sup-69@1",
       "label": "Long-table dinners, and what happens around them.",
